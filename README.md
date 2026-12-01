@@ -76,7 +76,7 @@ A controlled CPU load test was performed on the existing EC2 instance.
 
 ## Dashboard Screenshot
 
-![CloudWatch Monitoring Dashboard](cloudwatch-dashboard.png)
+![CloudWatch Monitoring Dashboard](screenshots/cloudwatch-dashboard.png)
 
 ## Skills Demonstrated
 
